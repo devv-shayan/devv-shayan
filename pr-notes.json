@@ -1,0 +1,6 @@
+{
+  "mudler/LocalAI#11962": "The mlx and vllm-omni backends now respect `enable_thinking=false`",
+  "pingdotgg/t3code#50077": "Typing no longer checks every keybinding or queries the DOM on each keystroke",
+  "bilawalsidhu/gods-eye-view#621": "Sign in with ChatGPT to use Realtime voice",
+  "Gathin23/cleanyourtv#4538": "Mac Dock, a macOS-style home launcher for Android TV"
+}
