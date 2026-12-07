@@ -2,7 +2,7 @@
 
 Agentic AI engineer, and founder of Agenza Labs (in stealth). I build AI agents, and apps that run AI on your own machine.
 
-[Website](https://www.shayanxkhan.com) | [LinkedIn](https://www.linkedin.com/in/agentic-ai-developer-shayan-khan) | [X](https://x.com/ShayanK70861275)
+[Website](https://next.shayanxkhan.com) | [LinkedIn](https://www.linkedin.com/in/agentic-ai-developer-shayan-khan) | [X](https://x.com/ShayanK70861275)
 
 ## Open source
 
