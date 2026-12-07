@@ -1,119 +1,25 @@
-## 💫 HI THERE! 
-🔭 I’m currently working as a AI Engineer<br>👯 I’m looking to collaborate on Agentic AI<br>🌱 I’m currently learning Agent Native Cloud Development<br>💬 Ask me about Agentic AI<br>
+# Shayan Khan
 
+Agentic AI engineer, and founder of Agenza Labs (in stealth). I build AI agents, and apps that run AI on your own machine.
 
-## 🌐 Socials:
-<p align="left" dir="auto">
-<a href="https://www.linkedin.com/in/agentic-ai-developer-shayan-khan" rel="nofollow">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" width="36" height="36" alt="LinkedIn" style="max-width: 100%;">
-  </a>
-<a href="https://x.com/ShayanK70861275" rel="nofollow">
-    <img src="https://img.freepik.com/free-vector/twitter-new-2023-x-logo-white-background-vector_1017-45422.jpg?size=338&ext=jpg&ga=GA1.1.1141335507.1719187200&semt=ais_user" width="36" height="36" alt="X" style="max-width: 100%;">
-  </a>
-    </p>
-  <br>
-  
-## 💻 Tech Stack:
-<p align="left" dir="auto">
-  
-  <a href="https://www.python.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://fastapi.tiangolo.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" width="36" height="36" alt="Fast API" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://www.docker.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://www.postgresql.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://cloud.google.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://www.typescriptlang.org/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://nextjs.org/docs" rel="nofollow">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" width="36" height="36" alt="NextJs" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://tailwindcss.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://git-scm.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://www.langchain.com/" rel="nofollow">
-    <img src="https://avatars.githubusercontent.com/u/126733545?s=200&v=4" width="36" height="36" alt="LangChain" style="max-width: 100%;">
-  </a>
-  
-<a href="https://www.pinecone.io/" rel="nofollow">
-  <img
-    src="https://static.cdnlogo.com/logos/p/46/pinecone.svg"
-    width="36" height="36"
-    alt="Pinecone"
-    style="max-width: 100%;"
-  >
-</a>
-  
-  <a href="https://www.mongodb.com/" rel="nofollow">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" style="max-width: 100%;">
-  </a>
-  
-<a href="https://azure.microsoft.com/" rel="nofollow">
-  <img
-    src="https://azurecomcdn.azureedge.net/cvt-1f6906433bcd406c96aaf6f597464832ea44cc00bf082ecaf9b1307de5b2e15/svg/azure-mono.svg"
-    width="36" height="36"
-    alt="Azure"
-    style="max-width: 100%;"
-  >
-</a>
+[Website](https://www.shayanxkhan.com) | [LinkedIn](https://www.linkedin.com/in/agentic-ai-developer-shayan-khan) | [X](https://x.com/ShayanK70861275)
 
-  
-<a href="https://ui.shadcn.com/" rel="nofollow">
-  <img
-    src="https://avatars.githubusercontent.com/u/124599?s=200&v=4"
-    width="36" height="36"
-    alt="ShadCN UI"
-    style="max-width: 100%;"
-  >
-</a>
+## Open source
 
+- [LocalAI #11962](https://github.com/mudler/LocalAI/pull/11962): the mlx and vllm-omni backends were ignoring `enable_thinking=false`. Fixed.
+- [t3code #50077](https://github.com/pingdotgg/t3code/pull/50077): every keystroke was checking all keybindings and querying the DOM. Plain typing now skips both.
+- [gods-eye-view #621](https://github.com/bilawalsidhu/gods-eye-view/pull/621): sign in with ChatGPT to use Realtime voice.
+- [cleanyourtv #4538](https://github.com/Gathin23/cleanyourtv/pull/4538): Mac Dock, a macOS-style home launcher for Android TV.
 
-  
-  <a href="https://www.framer.com/" rel="nofollow">
-    <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" width="36" height="36" alt="Framer" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://streamlit.io/" rel="nofollow">
-    <img src="https://avatars.githubusercontent.com/u/45109972?s=200&v=4" width="36" height="36" alt="Streamlit" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://docs.chainlit.io/" rel="nofollow">
-    <img src="https://avatars.githubusercontent.com/u/128686189?s=200&v=4" width="36" height="36" alt="Chainlit" style="max-width: 100%;">
-  </a>
-  
-  <a href="https://platform.openai.com/docs/assistants/overview" rel="nofollow">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg" width="36" height="36" alt="OpenAI Agent SDK" style="max-width: 100%;">
-  </a>
+## Projects
 
-  <a href="https://docs.agno.com/" rel="nofollow">
-  <img
-    src="https://cdn.prod.website-files.com/6796d350b8c706e4533e7e32/6796d350b8c706e4533e8011_Agno%20Logo.png"
-    width="36" height="36"
-    alt="Agno"
-    style="max-width: 100%;"
-  >
-</a>
-  
-</p>
-  <br>
+- [WAgent](https://github.com/devv-shayan/WAgent): a WhatsApp AI agent that runs on your computer and asks before it reads a chat.
+- [Noise-reduction](https://github.com/devv-shayan/Noise-reduction): a desktop app that removes background noise from audio, offline. Tauri, React, FastAPI.
+- [Trueears](https://www.trueearsai.com): voice typing for Windows that formats text for the app you're typing in. Rust, Tauri.
+- [aasaar](https://devv-shayan.github.io/aasaar/): research infrastructure for the Quran, from one ayah to a published paper.
+- [deslop](https://github.com/devv-shayan/deslop): a Claude Code skill that removes AI-writing tells from text.
+- [viva](https://github.com/devv-shayan/viva): students explain their own assignment in a short oral defense, and teachers get a report of what they could and couldn't explain. Built for OpenAI Build Week 2026.
+
+## Stack
+
+Python (FastAPI) and TypeScript (Next.js). OpenAI Agents SDK, LangChain and Agno for agents. Postgres and Docker.
