@@ -19,8 +19,8 @@ Merged pull requests to other people's projects.
 <!-- oss:start -->
 | Project | What I changed | PR |
 | --- | --- | --- |
-| [t3code](https://github.com/pingdotgg/t3code) (104k stars) | Load provider adapters and SDKs on first use | [#50768](https://github.com/pingdotgg/t3code/pull/50768) |
-| [t3code](https://github.com/pingdotgg/t3code) (104k stars) | Typing no longer checks every keybinding or queries the DOM on each keystroke | [#50077](https://github.com/pingdotgg/t3code/pull/50077) |
+| [t3code](https://github.com/pingdotgg/t3code) (105k stars) | Load provider adapters and SDKs on first use | [#50768](https://github.com/pingdotgg/t3code/pull/50768) |
+| [t3code](https://github.com/pingdotgg/t3code) (105k stars) | Typing no longer checks every keybinding or queries the DOM on each keystroke | [#50077](https://github.com/pingdotgg/t3code/pull/50077) |
 | [cleanyourtv](https://github.com/Gathin23/cleanyourtv) (65k stars) | Mac Dock, a macOS-style home launcher for Android TV | [#4538](https://github.com/Gathin23/cleanyourtv/pull/4538) |
 | [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) (70k stars) | Sign in with ChatGPT to use Realtime voice | [#621](https://github.com/bilawalsidhu/gods-eye-view/pull/621) |
 | [LocalAI](https://github.com/mudler/LocalAI) (51k stars) | The mlx and vllm-omni backends now respect `enable_thinking=false` | [#11962](https://github.com/mudler/LocalAI/pull/11962) |
